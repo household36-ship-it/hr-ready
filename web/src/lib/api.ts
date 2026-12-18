@@ -1,7 +1,9 @@
 import { supabase } from './supabase';
 import type { Company, Diagnosis, DiagnosisInput } from './types';
 
-const API_URL = (import.meta.env.VITE_API_URL as string | undefined) ?? 'http://localhost:8787';
+// Render는 호스트명만 넘겨줄 수 있어서, 스킴이 없으면 https:// 를 붙인다
+const rawApiUrl = ((import.meta.env.VITE_API_URL as string | undefined) ?? 'http://localhost:8787').replace(/\/+$/, '');
+const API_URL = /^https?:\/\//.test(rawApiUrl) ? rawApiUrl : `https://${rawApiUrl}`;
 
 export class ApiError extends Error {
   constructor(
