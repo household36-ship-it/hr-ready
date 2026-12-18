@@ -1,0 +1,13 @@
+# 환경변수 (키·비밀값)
+.env
+.env.*
+!.env.example
+
+# 의존성·빌드 결과
+node_modules/
+dist/
+.vite/
+
+# Supabase CLI 로컬 상태
+supabase/.temp/
+supabase/.branches/
