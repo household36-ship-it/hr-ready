@@ -20,12 +20,9 @@ services:
         value: https://eclzozliakrhajanbopz.supabase.co
       - key: SUPABASE_PUBLISHABLE_KEY
         sync: false
-      # 프론트 주소만 CORS 허용 (호스트명 → 서버가 https:// 를 붙인다)
+      # 프론트 주소만 CORS 허용. fromService 의 host 는 내부 이름이라 공개 주소를 직접 적는다.
       - key: ALLOWED_ORIGINS
-        fromService:
-          type: web
-          name: hr-ready-web
-          property: host
+        value: https://hr-ready-web-li4p.onrender.com
 
   # ── 프론트 (정적 사이트)
   - type: web
@@ -39,12 +36,9 @@ services:
         value: https://eclzozliakrhajanbopz.supabase.co
       - key: VITE_SUPABASE_PUBLISHABLE_KEY
         sync: false
-      # 백엔드 주소 (호스트명 → 프론트가 https:// 를 붙인다)
+      # 백엔드 공개 주소 (fromService 의 host 는 내부 이름이라 직접 적는다)
       - key: VITE_API_URL
-        fromService:
-          type: web
-          name: hr-ready-api
-          property: host
+        value: https://hr-ready-api-li4p.onrender.com
     routes:
       # 새로고침·직접 주소 입력 시에도 앱이 뜨도록 (SPA)
       - type: rewrite
