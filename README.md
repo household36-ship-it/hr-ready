@@ -47,17 +47,18 @@
 | 완성 기준: 배포 주소에서 진단 3회 → 최신순 이력, 새로고침 유지, 다른 계정 차단 | 통과 |
 | 약한 비밀번호 가입 → 서버 거부 | 통과 (422) |
 
-자세한 방법과 기록은 [`docs/3_VERIFICATION.md`](docs/3_VERIFICATION.md)에 있습니다.
+자세한 방법과 기록은 [`docs/5_VERIFICATION.md`](docs/5_VERIFICATION.md)에 있습니다.
 
 ## 문서
 
 | 문서 | 내용 |
 |---|---|
-| [`PRD.md`](PRD.md) | 범위, 판정 규칙, Must, 완성 기준, 검증 기록 |
+| [`docs/1_PRD.md`](docs/1_PRD.md) | 범위, 판정 규칙, Must, 완성 기준, 검증 기록 |
 | [`docs/0_DESIGN.md`](docs/0_DESIGN.md) | 설계 원칙, 6개월 로드맵 |
 | [`docs/2_TECH_SPEC.md`](docs/2_TECH_SPEC.md) | 구성, 데이터 구조, 권한, API, 환경변수 |
-| [`docs/3_VERIFICATION.md`](docs/3_VERIFICATION.md) | 테스트 방법과 결과 |
+| [`docs/3_WORK_UNITS.md`](docs/3_WORK_UNITS.md) | 단위 작업 순서와 작업별 완료 확인 |
 | [`docs/4_FINAL_CHECKLIST.md`](docs/4_FINAL_CHECKLIST.md) | 최종 점검, 운영 전 미구현 항목 |
+| [`docs/5_VERIFICATION.md`](docs/5_VERIFICATION.md) | 테스트 방법과 결과 |
 
 ## 로컬 실행
 

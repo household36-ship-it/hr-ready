@@ -1,6 +1,6 @@
 # 기술 명세 — HR Ready (MQ01)
 
-2026-12-18 · 기준: `PRD.md` · 검증: `docs/3_VERIFICATION.md`
+2026-12-18 · 기준: `docs/1_PRD.md` · 작업 순서: `docs/3_WORK_UNITS.md` · 검증: `docs/5_VERIFICATION.md`
 
 ## 1. 구성
 
